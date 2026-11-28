@@ -1,0 +1,90 @@
+# Firewatch Night — btop theme
+# Empty main_bg lets frosted terminal glass shine through.
+theme[main_bg]=""
+
+# Main text color
+theme[main_fg]="#EFE9F7"
+
+# Title color for boxes
+theme[title]="#FFC65C"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#FF8A4C"
+
+# Background & foreground of selected item in processes box
+theme[selected_bg]="#3D2B66"
+theme[selected_fg]="#FFF6E5"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6E658C"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#D5CEE6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1E183D"
+
+# Misc colors for processes box
+theme[proc_misc]="#5CD6F0"
+
+# Box outlines & dividers
+theme[cpu_box]="#FFC65C"
+theme[mem_box]="#5CD6F0"
+theme[net_box]="#C97DE0"
+theme[proc_box]="#FF8A4C"
+theme[div_line]="#3D2B66"
+
+# Temperature graph: moonlight cyan -> cabin amber -> ember coral
+theme[temp_start]="#5CD6F0"
+theme[temp_mid]="#FFC65C"
+theme[temp_end]="#F2647C"
+
+# CPU graph: night sky azure -> twilight violet -> watchtower amber
+theme[cpu_start]="#4FA3F7"
+theme[cpu_mid]="#C97DE0"
+theme[cpu_end]="#FFC65C"
+
+# Mem/Disk free meter
+theme[free_start]="#6ED9B4"
+theme[free_mid]="#5CD6F0"
+theme[free_end]="#4FA3F7"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4FA3F7"
+theme[cached_mid]="#C97DE0"
+theme[cached_end]="#E39FF5"
+
+# Mem/Disk available meter
+theme[available_start]="#FFC65C"
+theme[available_mid]="#FF8A4C"
+theme[available_end]="#F2647C"
+
+# Mem/Disk used meter
+theme[used_start]="#5CD6F0"
+theme[used_mid]="#FF8A4C"
+theme[used_end]="#F2647C"
+
+# Download graph: twilight violet -> amber -> coral
+theme[download_start]="#C97DE0"
+theme[download_mid]="#FFC65C"
+theme[download_end]="#FF8A4C"
+
+# Upload graph: sage -> cyan -> sky blue
+theme[upload_start]="#6ED9B4"
+theme[upload_mid]="#5CD6F0"
+theme[upload_end]="#4FA3F7"
+
+# Process box gradient
+theme[process_start]="#5CD6F0"
+theme[process_mid]="#C97DE0"
+theme[process_end]="#FFC65C"
+
+# Graph spectrum shades
+theme[gradient_color_0]="#0D0C24"
+theme[gradient_color_1]="#1E183D"
+theme[gradient_color_2]="#3D2B66"
+theme[gradient_color_3]="#6E658C"
+theme[gradient_color_4]="#8E86AD"
+theme[gradient_color_5]="#D5CEE6"
+theme[gradient_color_6]="#EFE9F7"
+theme[gradient_color_7]="#FFF6E5"

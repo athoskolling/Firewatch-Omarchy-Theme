@@ -1,0 +1,44 @@
+# Firewatch Night — Deep midnight indigo sky, twilight violet ridges,
+# warm watchtower amber cabin glow, sunset ember, and moonlight cyan.
+mode = "dark"
+
+# Primary surfaces
+background = "#0D0C24"
+dark_background = "#080718"
+darker_background = "#050410"
+lighter_background = "#1E183D"
+
+# Typography
+foreground = "#EFE9F7"
+dark_foreground = "#8E86AD"
+light_foreground = "#D5CEE6"
+bright_foreground = "#FFF6E5"
+
+# Accents & states
+accent = "#FFC65C"
+selection = "#3D2B66"
+selection_background = "#3D2B66"
+selection_foreground = "#FFF6E5"
+muted = "#6E658C"
+
+# Hyprland & shell border gradients
+hyprland_active_border = "rgba(ffc65cee) rgba(ff8a4cee) rgba(c97de0ee) 45deg"
+hyprland_inactive_border = "rgba(3d2b6688)"
+
+# Semantic palette
+red = "#F2647C"
+orange = "#FF8A4C"
+yellow = "#FFC65C"
+green = "#6ED9B4"
+cyan = "#5CD6F0"
+blue = "#4FA3F7"
+magenta = "#C97DE0"
+brown = "#8F5A5E"
+
+# Bright semantic palette
+bright_red = "#FF8599"
+bright_yellow = "#FFE08F"
+bright_green = "#94ECD0"
+bright_cyan = "#8CE8FC"
+bright_blue = "#82C2FF"
+bright_magenta = "#E39FF5"

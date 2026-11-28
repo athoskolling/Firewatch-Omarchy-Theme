@@ -1,0 +1,12 @@
+# Firewatch Night — Lock screen password input field
+text = "#EFE9F7"
+placeholder = "#8E86AD"
+text-error = "#F2647C"
+border = "#6E5AA8"
+border-active = "#FFC65C"
+border-error = "#F2647C"
+border-alpha = 1.0
+background = "#0D0C24"
+background-alpha = 0.84
+selection = "#FFC65C"
+selection-alpha = 0.45

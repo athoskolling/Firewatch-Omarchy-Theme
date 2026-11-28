@@ -1,0 +1,133 @@
+# Firewatch Night — Handcrafted Omarchy shell theme.
+# Deep frosted twilight indigo surfaces paired with glowing amber lantern
+# accents and amber-to-violet watchtower gradients.
+
+[bar]
+background       = "#0D0C24"
+background-alpha = 0.72
+text             = "#EFE9F7"
+active           = "#FF8A4C"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 30
+
+[hyprland]
+active-border            = "rgba(ffc65cee) rgba(ff8a4cee) rgba(c97de0ee) 45deg"
+active-border-foreground = "rgba(ffc65ccc) rgba(c97de0cc) 45deg"
+
+[controls]
+normal-color        = "#D5CEE6"
+normal-fill-alpha   = 0.05
+normal-border       = "#6E658C"
+normal-border-width = 1
+normal-border-alpha = 0.45
+
+hover-cursor-color        = "#C97DE0"
+hover-cursor-fill-alpha   = 0.14
+hover-cursor-border       = "#C97DE0"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.40
+
+focus-color        = "#FFC65C"
+focus-fill-alpha   = 0.12
+focus-border       = "#FFC65C"
+focus-border-width = 1
+focus-border-alpha = 0.60
+
+selected-color        = "#FFC65C"
+selected-fill-alpha   = 0.18
+selected-border       = "#FFC65C"
+selected-border-width = 1
+selected-border-alpha = 0.50
+
+pressed-fill-alpha   = 0.26
+selection-fill-alpha = 0.38
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#0D0C24"
+background-alpha = 0.88
+text             = "#EFE9F7"
+border           = "hyprland.active-border"
+border-alpha     = 0.90
+
+[tooltip]
+background       = "#131030"
+background-alpha = 0.94
+text             = "#FFF6E5"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.85
+
+[notifications]
+background       = "#0D0C24"
+background-alpha = 0.90
+text             = "#EFE9F7"
+border           = "hyprland.active-border"
+border-alpha     = 0.95
+countdown        = "#FFC65C"
+
+[launcher]
+background                = "#0D0C24"
+background-alpha          = 0.88
+text                      = "#EFE9F7"
+border                    = "hyprland.active-border"
+border-alpha              = 0.92
+scrim                     = "#050410"
+scrim-alpha               = 0.52
+selected-background       = "#3D2B66"
+selected-background-alpha = 0.55
+selected-text             = "#FFC65C"
+selected-border           = "#FFC65C"
+selected-border-alpha     = 0.55
+
+[menu]
+background                = "#0D0C24"
+background-alpha          = 0.90
+text                      = "#EFE9F7"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.90
+scrim                     = "#050410"
+scrim-alpha               = 0.50
+selected-background       = "#3D2B66"
+selected-background-alpha = 0.55
+selected-text             = "#FFC65C"
+selected-border           = "#FFC65C"
+selected-border-alpha     = 0.50
+
+[polkit]
+background       = "#0D0C24"
+background-alpha = 0.92
+text             = "#EFE9F7"
+text-error       = "#F2647C"
+border           = "hyprland.active-border"
+border-error     = "#F2647C"
+border-alpha     = 0.95
+scrim            = "#050410"
+scrim-alpha      = 0.55
+accent           = "#FFC65C"
+
+[lock]
+background       = "#0D0C24"
+background-alpha = 0.84
+text             = "#EFE9F7"
+placeholder      = "#8E86AD"
+text-error       = "#F2647C"
+border           = "#6E5AA8"
+border-active    = "#FFC65C"
+border-error     = "#F2647C"
+border-alpha     = 1.0
+selection        = "#FFC65C"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#FFF6E5"
+selected-border         = "#FFC65C"
+selected-border-alpha   = 1.0
+unselected-border       = "#C97DE0"
+unselected-border-alpha = 0.35
